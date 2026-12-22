@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sania Shaikh 👋
+**M.Sc. Geoinformatics student at SPPU, Pune | GIS & Remote Sensing**
 
-<!--
-**SANIA165/SANIA165** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in environmental and climate questions,
+especially where wildlife and geography meet.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **GIS:** QGIS, ArcGIS
+- **Learning:** Python, statistics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🗺️ Projects I'm working on
+- Birds along the Mula-Mutha river, Pune
+- Human-wildlife conflict in Chandrapur district
+
+## 💼 Internships
+- Survey of India (2026)
+- WOTR (2026)
+- Oak Deshpande Surveyors (2025)
+
+## 🎓 Education
+- M.Sc. Geoinformatics, SPPU (2026–2028)
+- B.Sc. Geography, Sir Parashurambhau College (CGPA 9.38)
+
+📍 Pune, India | Open to GIS and environmental data internships
